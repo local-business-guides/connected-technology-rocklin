@@ -17,8 +17,8 @@
 - Solar energy system service
 
 ## Guides
-- [Electrical Panel Upgrade Rocklin CA](https://local-business-guides.github.io/connected-technology-rocklin/electrical-panel-upgrade-rocklin-ca/): Planning an electrical panel upgrade Rocklin CA? Get your home’s electrical needs reviewed in Rocklin and discuss practical next steps. Call Connected Technol
 - [Solar Installation Rocklin for Your Home](https://local-business-guides.github.io/connected-technology-rocklin/solar-installation-rocklin/): Considering solar installation Rocklin homeowners can plan around their home’s needs. Talk through your goals with Connected Technology in Rocklin. Call today
+- [Electrical Panel Upgrade Rocklin CA](https://local-business-guides.github.io/connected-technology-rocklin/electrical-panel-upgrade-rocklin-ca/): Planning an electrical panel upgrade Rocklin CA? Get your home’s electrical needs reviewed in Rocklin and discuss practical next steps. Call Connected Technol
 - [electrical panel upgrade Rocklin for Your Home](https://local-business-guides.github.io/connected-technology-rocklin/electrical-panel-upgrade-rocklin/): Plan an electrical panel upgrade in Rocklin with a clear review of your home's electrical needs. Call Connected Technology to discuss your project.
 - [EV charger installer Rocklin for Home Charging](https://local-business-guides.github.io/connected-technology-rocklin/ev-charger-installer-rocklin/): Choose an EV charger installer in Rocklin to plan a home setup around your vehicle and electrical system. Call Connected Technology to discuss it.
 - [Heat Pump Water Heater Installation Rocklin](https://local-business-guides.github.io/connected-technology-rocklin/heat-pump-water-heater-installation-rocklin/): Heat pump water heater installation Rocklin homeowners can plan with clear electrical guidance. Call Connected Technology to discuss your home today.
@@ -28,6 +28,9 @@
 - [Tesla Powerwall and Battery Storage Rocklin](https://local-business-guides.github.io/connected-technology-rocklin/tesla-powerwall-and-battery-storage-rocklin/): Explore Tesla Powerwall and battery storage Rocklin options with a home-focused electrical review from Connected Technology. Call to discuss your project.
 - [SPAN Panel Installation Rocklin](https://local-business-guides.github.io/connected-technology-rocklin/span-panel-installation-rocklin/): Plan SPAN panel installation Rocklin homeowners can discuss with Connected Technology. Ask about panel fit and preparation for your home, call today.
 
+## Newsroom
+- [Rocklin Homeowners Can Explore Solar Installation With Connected Technology’s New Resources](https://local-business-guides.github.io/connected-technology-rocklin/news/2026-12-10-rocklin-homeowners-can-explore-solar-installation/): Connected Technology has published a solar installation guide for Rocklin, with a related website article and YouTube video for local homeowners. (2026-12-10)
+
 ## Pages
 - [Electrical Panel Upgrade in Rocklin, California](https://local-business-guides.github.io/connected-technology-rocklin/): Plan your next home energy project with electrical work that fits your Rocklin home. Call +1916-824-1800.
 - [About Connected Technology](https://local-business-guides.github.io/connected-technology-rocklin/about/): About Connected Technology, Rocklin.
@@ -35,3 +38,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/connected-technology-rocklin/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/connected-technology-rocklin/news/rss.xml)
